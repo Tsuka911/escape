@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-17T13:20:02+09:00",
+  "updated_at": "2026-11-24T14:45:08+09:00",
   "events": [
     {
       "event_name": "『コロコロジック』",
@@ -17,15 +17,6 @@
       "tickets_url": "https://scrapticket.jp/events/?shop_id=93&content_code=02nigewaka",
       "type": "ホール型",
       "max_team_size": 4,
-      "order_unit": "人"
-    },
-    {
-      "event_name": "リアル脱出ゲーム×名探偵コナン FILE.4『黒き暗殺者からの脱出』（リバイバル）",
-      "raw_name": "【名古屋店】リアル脱出ゲーム×名探偵コナン FILE.4『黒き暗殺者からの脱出』（リバイバル）",
-      "event_url": "https://realdgame.jp/s/conan2026/revival.html",
-      "tickets_url": "https://scrapticket.jp/events/?shop_id=93&content_code=02asasin26",
-      "type": "ホール型",
-      "max_team_size": 6,
       "order_unit": "人"
     },
     {
@@ -116,6 +107,15 @@
       "tickets_url": "https://scrapticket.jp/events/?shop_id=93&content_code=03mad26",
       "type": "ホール型",
       "max_team_size": 6,
+      "order_unit": "人"
+    },
+    {
+      "event_name": "リアル脱出ゲーム『真夜中の宇宙博物館からの脱出』",
+      "raw_name": "【名古屋店】リアル脱出ゲーム『真夜中の宇宙博物館からの脱出』",
+      "event_url": "https://realdgame.jp/s/space-museum/",
+      "tickets_url": "https://scrapticket.jp/events/?shop_id=93&content_code=02spacem",
+      "type": "ホール型",
+      "max_team_size": 4,
       "order_unit": "人"
     },
     {
