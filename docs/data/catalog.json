@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-24T14:45:08+09:00",
+  "updated_at": "2026-12-01T19:25:33+09:00",
   "events": [
     {
       "event_name": "『コロコロジック』",
@@ -17,15 +17,6 @@
       "tickets_url": "https://scrapticket.jp/events/?shop_id=93&content_code=02nigewaka",
       "type": "ホール型",
       "max_team_size": 4,
-      "order_unit": "人"
-    },
-    {
-      "event_name": "リアル脱出ゲーム×名探偵コナン『疾風の追走からの脱出』",
-      "raw_name": "【名古屋店】リアル脱出ゲーム×名探偵コナン『疾風の追走からの脱出』",
-      "event_url": "https://realdgame.jp/s/conan2026/",
-      "tickets_url": "https://scrapticket.jp/events/?shop_id=93&content_code=01conan262",
-      "type": "ホール型",
-      "max_team_size": 6,
       "order_unit": "人"
     },
     {
@@ -59,7 +50,7 @@
       "event_name": "リアル脱出ゲーム『からくりの罠潜む忍者屋敷からの脱出』",
       "raw_name": "【名古屋店】リアル脱出ゲーム『からくりの罠潜む忍者屋敷からの脱出』",
       "event_url": "https://realdgame.jp/s/ninjayashiki/",
-      "tickets_url": "https://scrapticket.jp/events/?shop_id=93&content_code=10ninja",
+      "tickets_url": "https://scrapticket.jp/events/?shop_id=93&content_code=10ninja26",
       "type": "ルーム型",
       "max_team_size": 8,
       "order_unit": "人"
@@ -78,15 +69,6 @@
       "raw_name": "【名古屋店】リアル脱出ゲーム『パズルルームからの脱出2』（リバイバル）",
       "event_url": "https://realdgame.jp/shop/nagoya/events/puzzle22025/",
       "tickets_url": "https://scrapticket.jp/events/?shop_id=93&content_code=10pzl226",
-      "type": "ルーム型",
-      "max_team_size": 10,
-      "order_unit": "人"
-    },
-    {
-      "event_name": "リアル脱出ゲーム『パズルルームからの脱出』（リバイバル）",
-      "raw_name": "【名古屋店】リアル脱出ゲーム『パズルルームからの脱出』（リバイバル）",
-      "event_url": "https://realdgame.jp/shop/nagoya/events/puzzle12025/",
-      "tickets_url": "https://scrapticket.jp/events/?shop_id=93&content_code=10pzl_26",
       "type": "ルーム型",
       "max_team_size": 10,
       "order_unit": "人"
@@ -138,18 +120,32 @@
     }
   ],
   "meta_by_url": {
+    "https://realdgame.jp/s/retry-maoujo/": {
+      "title": "リアル脱出ゲーム『勇者が何度も死ぬ魔王城からの脱出』",
+      "type": "ホール型",
+      "start_type": "随時スタート",
+      "max_team_size": 4,
+      "is_anytime": true
+    },
     "https://realdgame.jp/shop/nagoya/events/winterfes2026/": {
       "title": "名古屋店ふゆまつり2026",
       "type": null,
-      "start_type": "",
-      "max_team_size": null,
-      "is_anytime": false
+      "start_type": "随時スタート",
+      "max_team_size": 4,
+      "is_anytime": true
     },
     "https://realdgame.jp/shop/nagoya/events/mad26/": {
       "title": "リアル脱出ゲーム『マッド博士の異常な遺言状』（リバイバル）",
       "type": "ホール型",
       "start_type": "一斉スタート",
       "max_team_size": 6,
+      "is_anytime": false
+    },
+    "https://realdgame.jp/shop/nagoya/events/tokiqil-limited-nagoya/": {
+      "title": "TOKIQIL LIMITED NAGOYA",
+      "type": null,
+      "start_type": "一斉スタート",
+      "max_team_size": 1,
       "is_anytime": false
     },
     "https://realdgame.jp/shop/nagoya/events/puzzle22025/": {
@@ -361,28 +357,35 @@
       "start_type": "随時スタート",
       "max_team_size": null,
       "is_anytime": true
-    },
-    "https://realdgame.jp/shop/nagoya/events/tokiqil-limited-nagoya/": {
-      "title": "TOKIQIL LIMITED NAGOYA",
-      "type": null,
-      "start_type": "",
-      "max_team_size": null,
-      "is_anytime": false
     }
   },
   "meta_by_title": {
+    "リアル脱出ゲーム「勇者が何度も死ぬ魔王城からの脱出」": {
+      "title": "リアル脱出ゲーム『勇者が何度も死ぬ魔王城からの脱出』",
+      "type": "ホール型",
+      "start_type": "随時スタート",
+      "max_team_size": 4,
+      "is_anytime": true
+    },
     "名古屋店ふゆまつり2026": {
       "title": "名古屋店ふゆまつり2026",
       "type": null,
-      "start_type": "",
-      "max_team_size": null,
-      "is_anytime": false
+      "start_type": "随時スタート",
+      "max_team_size": 4,
+      "is_anytime": true
     },
     "リアル脱出ゲーム「マッド博士の異常な遺言状」（リバイバル）": {
       "title": "リアル脱出ゲーム『マッド博士の異常な遺言状』（リバイバル）",
       "type": "ホール型",
       "start_type": "一斉スタート",
       "max_team_size": 6,
+      "is_anytime": false
+    },
+    "TOKIQILLIMITEDNAGOYA": {
+      "title": "TOKIQIL LIMITED NAGOYA",
+      "type": null,
+      "start_type": "一斉スタート",
+      "max_team_size": 1,
       "is_anytime": false
     },
     "リアル脱出ゲーム「パズルルームからの脱出2」（リバイバル）": {
@@ -594,13 +597,6 @@
       "start_type": "随時スタート",
       "max_team_size": null,
       "is_anytime": true
-    },
-    "TOKIQILLIMITEDNAGOYA": {
-      "title": "TOKIQIL LIMITED NAGOYA",
-      "type": null,
-      "start_type": "",
-      "max_team_size": null,
-      "is_anytime": false
     }
   }
 }
