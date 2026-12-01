@@ -285,11 +285,14 @@ function openShareSheet(item) {
     '<div class="foot-note">送る前に自由に書き換えられます。上の設定を変えると書き直されます。</div>' +
 
     '<div class="share-actions">' +
-    '<button type="button" class="btn btn-primary full" id="shareSend">' + SHARE_ICON + 'LINEで送る</button>' +
+    '<button type="button" class="btn btn-primary full" id="shareCopyOpen">' + SHARE_ICON + 'コピーしてLINEを開く</button>' +
     '<div class="share-actions-sub">' +
-    '<button type="button" class="btn" id="shareLine">LINEを直接開く</button>' +
-    '<button type="button" class="btn" id="shareCopy">コピー</button>' +
-    '</div></div>' +
+    '<button type="button" class="btn" id="shareCopy">コピーだけ</button>' +
+    '<button type="button" class="btn" id="shareSend">そのまま送る</button>' +
+    '</div>' +
+    '<div class="foot-note share-why">LINEは<b>入力欄に貼り付けてから送る</b>と日付が青いリンクになり、' +
+    'タップでカレンダーに登録できます。「そのまま送る」（共有シート経由）だと入力欄を通らないため青くなりません。</div>' +
+    '</div>' +
 
     '</div></div></div>';
 
@@ -364,9 +367,9 @@ function shareWireSheet() {
   const ref = el('shareRef');
   ref.oninput = () => { st.ref = ref.value; shareRefreshText(); };
 
-  el('shareSend').onclick = () => shareSendText(el('shareText').value);
-  el('shareLine').onclick = () => shareOpenLineApp(el('shareText').value);
+  el('shareCopyOpen').onclick = () => shareCopyAndOpenLine(el('shareText').value);
   el('shareCopy').onclick = () => shareCopyText(el('shareText').value);
+  el('shareSend').onclick = () => shareSendText(el('shareText').value);
 }
 
 function shareRememberMoney() {
@@ -399,20 +402,38 @@ function shareOpenLineApp(text) {
   window.open('https://line.me/R/share?text=' + encodeURIComponent(text), '_blank', 'noopener');
 }
 
-async function shareCopyText(text) {
-  if (!text) return;
+async function shareCopyText(text, msg) {
+  if (!text) return false;
+  const done = msg || 'コピーしました';
   try {
     await navigator.clipboard.writeText(text);
-    shareToast('コピーしました');
-    return;
+    shareToast(done);
+    return true;
   } catch (e) { /* 下のフォールバックへ */ }
   const ta = el('shareText');
   if (ta) {
     ta.focus();
     ta.select();
-    try { document.execCommand('copy'); shareToast('コピーしました'); }
-    catch (e2) { shareToast('コピーできませんでした'); }
+    try { document.execCommand('copy'); shareToast(done); return true; }
+    catch (e2) { /* 下へ */ }
   }
+  shareToast('コピーできませんでした。文面を長押しして選択してください');
+  return false;
+}
+
+function shareIsMobile() {
+  return /iPhone|iPad|iPod|Android/i.test(navigator.userAgent || '');
+}
+
+// コピーしてからLINEアプリを開く。
+// LINEは「入力欄に貼り付けてから送信」したメッセージの日付だけを青いリンクにするため、
+// 共有シートで直接送る経路（shareSendText）では日付がリンクにならない。
+// だからこちらを主役のボタンにしている。
+async function shareCopyAndOpenLine(text) {
+  const ok = await shareCopyText(text, 'コピーしました。LINEの入力欄に貼り付けて送ってください');
+  if (!ok) return;
+  if (!shareIsMobile()) return;           // パソコンではLINEを開かずコピーだけ
+  setTimeout(() => { window.location.href = 'line://nv/chat'; }, 400);
 }
 
 function shareToast(msg) {
