@@ -84,7 +84,7 @@ def fetch_event_meta(force: bool = False) -> dict:
         "by_url": {event_url: meta},
         "by_title": {normalized_title: meta},
     }
-    meta = {title, type, start_type, max_team_size, is_anytime}
+    meta = {title, type, start_type, max_team_size, is_anytime, duration_min, price_text}
     """
     cache = load_cache()
     if not force and _is_valid(cache, "meta", CACHE_HOURS_META):
@@ -136,12 +136,29 @@ def fetch_event_meta(force: bool = False) -> dict:
                 if nums:
                     max_team_size = int(nums[-1])
 
+            # 所要時間（目安・分）。一覧の icon_time は「待ち時間・解説込みの全体」
+            duration_min = None
+            time_el = a.find("p", class_="icon_time")
+            if time_el:
+                nums = re.findall(r"\d+", time_el.get_text(strip=True))
+                if nums:
+                    duration_min = int(nums[0])
+
+            # 参考料金（「（前売）3,700円～」のような表記をそのまま保持）
+            # グループ券/バラ券・平日/土日・年齢で実額が変わるので、あくまで目安表示用
+            price_text = None
+            price_el = a.find("p", class_="icon_price")
+            if price_el:
+                price_text = price_el.get_text(strip=True) or None
+
             meta = {
                 "title": re.sub(r"^【[^】]*】\s*", "", title_raw).strip(),
                 "type": event_type,
                 "start_type": start_text,
                 "max_team_size": max_team_size,
                 "is_anytime": is_anytime,
+                "duration_min": duration_min,
+                "price_text": price_text,
             }
             by_url[href] = meta
             by_title[normalize_title(title_raw)] = meta
@@ -342,6 +359,8 @@ def list_events(exclude_anytime: bool = True, force: bool = False) -> list:
                 "tickets_url": ev.get("tickets_url"),
                 "type": meta.get("type") if meta else None,
                 "max_team_size": meta.get("max_team_size") if meta else None,
+                "duration_min": meta.get("duration_min") if meta else None,
+                "price_text": meta.get("price_text") if meta else None,
                 "order_unit": ev.get("order_unit", "組"),
             }
 

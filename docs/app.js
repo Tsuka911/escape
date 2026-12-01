@@ -219,6 +219,8 @@ function integrateRows(dateStr, events) {
       tickets_url: ev.tickets_url,
       type: meta ? meta.type : null,
       max_team_size: meta ? meta.max_team_size : null,
+      duration_min: meta ? meta.duration_min : null,
+      price_text: meta ? meta.price_text : null,
       order_unit: ev.order_unit || '組',
       slots,
     });
@@ -549,6 +551,7 @@ function notice(msg, kind) { return `<div class="notice ${kind || ''}">${esc(msg
 // ============================================================
 function renderActiveView() {
   updatedInfoText();
+  shareReset();   // 共有ボタンに渡すデータを作り直す（share.js）
   if (S.activeView === 'event') renderEventView();
   else if (S.activeView === 'date') renderDateView();
   else renderCalendarView();
@@ -616,6 +619,7 @@ async function runEventSearch() {
     meta.map(([k, v]) => `<span class="meta-chip">${esc(k)} <b>${esc(v)}</b></span>`).join('') + '</div>';
 
   // 選択演目の行だけ抽出 → 枠を整形
+  shareReset();
   const target = rows.filter((row) => row.event_name === S.selEvent);
   const tableRows = [];
   for (const row of target) {
@@ -623,7 +627,7 @@ async function runEventSearch() {
     for (const s of filterSlots(row.slots, S.filterTimes)) {
       if (S.hideFull && s.stock === 0) continue;
       const [status, text] = capacityStatus(s.stock, unit, S.groupSize);
-      tableRows.push({ d, dayLabel: `${d.getMonth() + 1}/${d.getDate()}(${row.weekday})`, time: s.time, text, status, url: s.ticket_url || '' });
+      tableRows.push({ d, dateISO: row.date, dayLabel: `${d.getMonth() + 1}/${d.getDate()}(${row.weekday})`, time: s.time, text, status, url: s.ticket_url || '' });
     }
   }
 
@@ -637,14 +641,33 @@ async function runEventSearch() {
   const byDay = new Map();
   for (const tr of tableRows) { if (!byDay.has(tr.dayLabel)) byDay.set(tr.dayLabel, []); byDay.get(tr.dayLabel).push(tr); }
 
+  // 共有テキストに載せる演目情報（share.js が使う）
+  const shareBase = {
+    event_name: S.selEvent,
+    event_url: ev ? ev.event_url : '',
+    tickets_url: ev ? ev.tickets_url : '',
+    type: ev ? ev.type : null,
+    max_team_size: ev ? ev.max_team_size : null,
+    duration_min: ev ? ev.duration_min : null,
+    price_text: ev ? ev.price_text : null,
+  };
+  const shareAllDays = [];
+  for (const [, items] of byDay) {
+    shareAllDays.push({ date: items[0].dateISO, slots: items.map((it) => ({ time: it.time, text: it.text })) });
+  }
+
   let html = metaHTML;
+  html += shareBarBtn(Object.assign({}, shareBase, { days: shareAllDays }),
+    `この${tableRows.length}枠を候補としてLINEで送る`);
   for (const [, items] of byDay) {
     html += dayHeadHTML(items[0].d, `空き ${items.length} 枠`);
     const cards = items.map((it) =>
       '<div class="slot-card">' +
       `<div class="slot-time">${esc(it.time)}</div>` +
       `<span class="badge ${STATUS_CLASS[it.status]}">${esc(it.text)}</span>` +
-      bookBtn(it.url) + '</div>'
+      '<div class="card-links">' + bookBtn(it.url) +
+      shareIconBtn(Object.assign({}, shareBase, { date: it.dateISO, time: it.time, text: it.text })) +
+      '</div></div>'
     ).join('');
     html += `<div class="card-grid grid-slots">${cards}</div>`;
   }
@@ -699,6 +722,7 @@ async function runDateSearch() {
 function renderDateResult() {
   const out = el('dateResult');
   if (!_dateRowsCache) return;
+  shareReset();
   const exSet = new Set(S.excluded);
   const byDate = new Map();
   for (const row of _dateRowsCache) {
@@ -726,20 +750,27 @@ function buildDayEvents(dayRows) {
     const unit = r.order_unit;
     const slots = filterSlots(r.slots, S.filterTimes);
     const slotsInfo = [];
+    const shareSlots = [];
     const ranks = [];
     for (const s of slots) {
-      const [status] = capacityStatus(s.stock, unit, S.groupSize);
+      const [status, statusText] = capacityStatus(s.stock, unit, S.groupSize);
       ranks.push(STATUS_RANK[status]);
       if (S.hideFull && s.stock === 0) continue;
       const stockStr = s.stock === 0 ? '満' : `${s.stock}${unit}`;
       slotsInfo.push({ label: `${STATUS_MARK[status]} ${s.time}（${stockStr}）`, status });
+      shareSlots.push({ time: s.time, text: statusText });
     }
     if (slotsInfo.length === 0) continue;
     const bestRank = ranks.length ? Math.min(...ranks) : 3;
     const metaParts = [];
     if (r.type) metaParts.push(r.type);
     if (r.max_team_size) metaParts.push(`最大${r.max_team_size}人`);
-    rendered.push({ event_name: r.event_name, meta: metaParts.join(' ・ '), slots: slotsInfo, url: r.tickets_url || '', event_url: r.event_url || '', rank: bestRank });
+    rendered.push({
+      event_name: r.event_name, meta: metaParts.join(' ・ '), slots: slotsInfo,
+      url: r.tickets_url || '', event_url: r.event_url || '', rank: bestRank,
+      shareSlots, type: r.type, max_team_size: r.max_team_size,
+      duration_min: r.duration_min, price_text: r.price_text,
+    });
   }
   return rendered;
 }
@@ -750,13 +781,19 @@ function dayEventCardsHTML(d, dayRows) {
   if (S.sortMode === '演目名順') rendered.sort((a, b) => a.event_name.localeCompare(b.event_name, 'ja'));
   else rendered.sort((a, b) => a.rank - b.rank);
 
+  const dateISO = toISO(d);
   let html = dayHeadHTML(d, `${rendered.length} 演目`);
   const cards = rendered.map((it) => {
     const chips = it.slots.map((si) => `<span class="chip ${STATUS_CLASS[si.status]}">${esc(si.label)}</span>`).join('');
     const metaHTML = it.meta ? `<div class="event-meta">${esc(it.meta)}</div>` : '';
-    const links = it.event_url
-      ? `<div class="card-links">${bookBtn(it.url)}${detailBtn(it.event_url)}</div>`
-      : bookBtn(it.url);
+    const sharePayload = {
+      event_name: it.event_name, event_url: it.event_url, tickets_url: it.url,
+      type: it.type, max_team_size: it.max_team_size,
+      duration_min: it.duration_min, price_text: it.price_text,
+      days: [{ date: dateISO, slots: it.shareSlots }],
+    };
+    const links = '<div class="card-links">' + bookBtn(it.url) +
+      (it.event_url ? detailBtn(it.event_url) : '') + shareIconBtn(sharePayload) + '</div>';
     return '<div class="event-card">' +
       `<div class="event-name">${esc(it.event_name)}</div>${metaHTML}` +
       `<div class="slot-chips">${chips}</div>${links}</div>`;
@@ -905,10 +942,21 @@ function renderCalDrill(slotsByDate, ev, unit) {
   } else {
     const cards = slots.map((s) => {
       const [status, text] = capacityStatus(s.stock, unit, S.groupSize);
+      const sharePayload = {
+        event_name: S.selEvent,
+        event_url: ev ? ev.event_url : '',
+        tickets_url: ev ? ev.tickets_url : '',
+        type: ev ? ev.type : null,
+        max_team_size: ev ? ev.max_team_size : null,
+        duration_min: ev ? ev.duration_min : null,
+        price_text: ev ? ev.price_text : null,
+        date: ds, time: s.time, text,
+      };
       return '<div class="slot-card">' +
         `<div class="slot-time">${esc(s.time)}</div>` +
         `<span class="badge ${STATUS_CLASS[status]}">${esc(text)}</span>` +
-        bookBtn(s.ticket_url || '') + '</div>';
+        '<div class="card-links">' + bookBtn(s.ticket_url || '') +
+        shareIconBtn(sharePayload) + '</div></div>';
     }).join('');
     html += `<div class="card-grid grid-slots">${cards}</div>`;
   }

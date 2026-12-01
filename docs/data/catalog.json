@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T19:25:33+09:00",
+  "updated_at": "2026-12-01T23:53:50+09:00",
   "events": [
     {
       "event_name": "『コロコロジック』",
@@ -8,6 +8,8 @@
       "tickets_url": "https://scrapticket.jp/events/?shop_id=93&content_code=krklgc",
       "type": null,
       "max_team_size": 3,
+      "duration_min": 20,
+      "price_text": "（前売）一人あたり900円～",
       "order_unit": "組"
     },
     {
@@ -17,6 +19,8 @@
       "tickets_url": "https://scrapticket.jp/events/?shop_id=93&content_code=02nigewaka",
       "type": "ホール型",
       "max_team_size": 4,
+      "duration_min": 120,
+      "price_text": "（前売）3,800円〜",
       "order_unit": "人"
     },
     {
@@ -26,6 +30,8 @@
       "tickets_url": "https://scrapticket.jp/events/?shop_id=93&content_code=01frieren2",
       "type": "ホール型",
       "max_team_size": 4,
+      "duration_min": 120,
+      "price_text": "（前売）3,700円〜",
       "order_unit": "人"
     },
     {
@@ -35,6 +41,8 @@
       "tickets_url": "https://scrapticket.jp/events/?shop_id=93&content_code=10red_26",
       "type": "ルーム型",
       "max_team_size": 6,
+      "duration_min": 45,
+      "price_text": "（前売）3,000円〜",
       "order_unit": "人"
     },
     {
@@ -44,6 +52,8 @@
       "tickets_url": "https://scrapticket.jp/events/?shop_id=93&content_code=10jikken26",
       "type": "ホール型",
       "max_team_size": 4,
+      "duration_min": 35,
+      "price_text": "（前売）2,400円～",
       "order_unit": "人"
     },
     {
@@ -53,6 +63,8 @@
       "tickets_url": "https://scrapticket.jp/events/?shop_id=93&content_code=10ninja26",
       "type": "ルーム型",
       "max_team_size": 8,
+      "duration_min": 80,
+      "price_text": "（前売）4,200円〜",
       "order_unit": "人"
     },
     {
@@ -62,6 +74,8 @@
       "tickets_url": "https://scrapticket.jp/events/?shop_id=93&content_code=10itemd26",
       "type": "ルーム型",
       "max_team_size": 8,
+      "duration_min": 80,
+      "price_text": "（前売）3,800円〜",
       "order_unit": "人"
     },
     {
@@ -71,6 +85,8 @@
       "tickets_url": "https://scrapticket.jp/events/?shop_id=93&content_code=10pzl226",
       "type": "ルーム型",
       "max_team_size": 10,
+      "duration_min": 100,
+      "price_text": "（前売）3,600円～",
       "order_unit": "人"
     },
     {
@@ -80,6 +96,8 @@
       "tickets_url": "https://scrapticket.jp/events/?shop_id=93&content_code=10bank_26",
       "type": "ルーム型",
       "max_team_size": 6,
+      "duration_min": 100,
+      "price_text": "（前売）3,600円～",
       "order_unit": "人"
     },
     {
@@ -89,6 +107,8 @@
       "tickets_url": "https://scrapticket.jp/events/?shop_id=93&content_code=03mad26",
       "type": "ホール型",
       "max_team_size": 6,
+      "duration_min": 100,
+      "price_text": "（前売）3,500円～",
       "order_unit": "人"
     },
     {
@@ -98,6 +118,8 @@
       "tickets_url": "https://scrapticket.jp/events/?shop_id=93&content_code=02spacem",
       "type": "ホール型",
       "max_team_size": 4,
+      "duration_min": 110,
+      "price_text": "（前売）3,900円〜",
       "order_unit": "人"
     },
     {
@@ -107,6 +129,8 @@
       "tickets_url": "https://scrapticket.jp/events/?shop_id=93&content_code=10nazokabe",
       "type": null,
       "max_team_size": 4,
+      "duration_min": 90,
+      "price_text": "（前売）6,300円〜",
       "order_unit": "人"
     },
     {
@@ -116,6 +140,8 @@
       "tickets_url": "https://scrapticket.jp/events/?shop_id=93&content_code=10nazob_26",
       "type": "ルーム型",
       "max_team_size": 10,
+      "duration_min": 100,
+      "price_text": "（前売）3,900円〜",
       "order_unit": "人"
     }
   ],
@@ -125,238 +151,306 @@
       "type": "ホール型",
       "start_type": "随時スタート",
       "max_team_size": 4,
-      "is_anytime": true
+      "is_anytime": true,
+      "duration_min": 110,
+      "price_text": "（前売）4,000円～"
     },
     "https://realdgame.jp/shop/nagoya/events/winterfes2026/": {
       "title": "名古屋店ふゆまつり2026",
       "type": null,
       "start_type": "随時スタート",
       "max_team_size": 4,
-      "is_anytime": true
+      "is_anytime": true,
+      "duration_min": 110,
+      "price_text": "（前売）4,800円〜"
     },
     "https://realdgame.jp/shop/nagoya/events/mad26/": {
       "title": "リアル脱出ゲーム『マッド博士の異常な遺言状』（リバイバル）",
       "type": "ホール型",
       "start_type": "一斉スタート",
       "max_team_size": 6,
-      "is_anytime": false
+      "is_anytime": false,
+      "duration_min": 100,
+      "price_text": "（前売）3,500円～"
     },
     "https://realdgame.jp/shop/nagoya/events/tokiqil-limited-nagoya/": {
       "title": "TOKIQIL LIMITED NAGOYA",
       "type": null,
       "start_type": "一斉スタート",
       "max_team_size": 1,
-      "is_anytime": false
+      "is_anytime": false,
+      "duration_min": 60,
+      "price_text": "一律：2,000円"
     },
     "https://realdgame.jp/shop/nagoya/events/puzzle22025/": {
       "title": "リアル脱出ゲーム『パズルルームからの脱出2』（リバイバル）",
       "type": "ルーム型",
       "start_type": "一斉スタート",
       "max_team_size": 10,
-      "is_anytime": false
+      "is_anytime": false,
+      "duration_min": 100,
+      "price_text": "（前売）3,600円～"
     },
     "https://realdgame.jp/s/fgo2026": {
       "title": "Fate/Grand Order×リアル脱出ゲーム 『謎特異点 FINAL 無間冤罪地獄からの脱出』",
       "type": "ホール型",
       "start_type": "一斉スタート",
       "max_team_size": 6,
-      "is_anytime": false
+      "is_anytime": false,
+      "duration_min": 120,
+      "price_text": "（前売）4,500円〜"
     },
     "https://realdgame.jp/s/nigewaka/": {
       "title": "リアル脱出ゲーム×『逃げ上手の若君』『鬼々迫る戦場からの脱出』",
       "type": "ホール型",
       "start_type": "一斉スタート",
       "max_team_size": 4,
-      "is_anytime": false
+      "is_anytime": false,
+      "duration_min": 120,
+      "price_text": "（前売）3,800円〜"
     },
     "https://realdgame.jp/s/space-museum/": {
       "title": "リアル脱出ゲーム『真夜中の宇宙博物館からの脱出』",
       "type": "ホール型",
       "start_type": "一斉スタート",
       "max_team_size": 4,
-      "is_anytime": false
+      "is_anytime": false,
+      "duration_min": 110,
+      "price_text": "（前売）3,900円〜"
     },
     "https://realdgame.jp/s/frieren2/": {
       "title": "リアル脱出ゲーム×葬送のフリーレン『魔族潜む村からの脱出』",
       "type": "ホール型",
       "start_type": "一斉スタート",
       "max_team_size": 4,
-      "is_anytime": false
+      "is_anytime": false,
+      "duration_min": 120,
+      "price_text": "（前売）3,700円〜"
     },
     "https://realdgame.jp/s/conan2026/": {
       "title": "リアル脱出ゲーム×名探偵コナン『疾風の追走からの脱出』",
       "type": "ホール型",
       "start_type": "一斉スタート",
       "max_team_size": 6,
-      "is_anytime": false
+      "is_anytime": false,
+      "duration_min": 120,
+      "price_text": "（前売）3,700円〜"
     },
     "https://realdgame.jp/shop/nagoya/events/asasin26/": {
       "title": "リアル脱出ゲーム×名探偵コナン FILE.4『黒き暗殺者からの脱出』（リバイバル）",
       "type": "ホール型",
       "start_type": "一斉スタート",
       "max_team_size": 6,
-      "is_anytime": false
+      "is_anytime": false,
+      "duration_min": 120,
+      "price_text": "（前売）3,500円〜"
     },
     "https://realdgame.jp/shop/nagoya/events/jikken26/": {
       "title": "リアル脱出ゲーム『ある実験室からの脱出』（リバイバル）",
       "type": "ホール型",
       "start_type": "一斉スタート",
       "max_team_size": 4,
-      "is_anytime": false
+      "is_anytime": false,
+      "duration_min": 35,
+      "price_text": "（前売）2,400円～"
     },
     "https://realdgame.jp/s/ninjayashiki/": {
       "title": "リアル脱出ゲーム『からくりの罠潜む忍者屋敷からの脱出』",
       "type": "ルーム型",
       "start_type": "一斉スタート",
       "max_team_size": 8,
-      "is_anytime": false
+      "is_anytime": false,
+      "duration_min": 80,
+      "price_text": "（前売）4,200円〜"
     },
     "https://realdgame.jp/shop/nagoya/events/nazodarake/": {
       "title": "リアル脱出ゲーム『ナゾだらけの部屋からの脱出』（リバイバル）",
       "type": null,
       "start_type": "随時スタート",
       "max_team_size": 4,
-      "is_anytime": true
+      "is_anytime": true,
+      "duration_min": 70,
+      "price_text": "（前売）一人あたり2,500円〜"
     },
     "https://realdgame.jp/shop/nagoya/events/puzzle12025/": {
       "title": "リアル脱出ゲーム『パズルルームからの脱出』（リバイバル）",
       "type": "ルーム型",
       "start_type": "一斉スタート",
       "max_team_size": 10,
-      "is_anytime": false
+      "is_anytime": false,
+      "duration_min": 100,
+      "price_text": "（前売）3,500円〜"
     },
     "https://realdgame.jp/s/item/": {
       "title": "リアル脱出ゲーム『アイテムだらけの部屋からの脱出』",
       "type": "ルーム型",
       "start_type": "一斉スタート",
       "max_team_size": 8,
-      "is_anytime": false
+      "is_anytime": false,
+      "duration_min": 80,
+      "price_text": "（前売）3,800円〜"
     },
     "https://realdgame.jp/shop/nagoya/events/magnolia2025/": {
       "title": "リアル脱出ゲーム『マグノリア銀行からの脱出』（リバイバル）",
       "type": "ルーム型",
       "start_type": "一斉スタート",
       "max_team_size": 6,
-      "is_anytime": false
+      "is_anytime": false,
+      "duration_min": 100,
+      "price_text": "（前売）3,600円～"
     },
     "https://realdgame.jp/shop/nagoya/events/nazobeya24/": {
       "title": "リアル脱出ゲーム『謎の部屋からの脱出』（リバイバル）",
       "type": "ルーム型",
       "start_type": "一斉スタート",
       "max_team_size": 10,
-      "is_anytime": false
+      "is_anytime": false,
+      "duration_min": 100,
+      "price_text": "（前売）3,900円〜"
     },
     "https://realdgame.jp/shop/nagoya/events/red/": {
       "title": "リアル脱出ゲーム『Escape from The RED ROOM』",
       "type": "ルーム型",
       "start_type": "一斉スタート",
       "max_team_size": 6,
-      "is_anytime": false
+      "is_anytime": false,
+      "duration_min": 45,
+      "price_text": "（前売）3,000円〜"
     },
     "https://realdgame.jp/shop/nagoya/events/nazokabe/": {
       "title": "リアル脱出ゲーム『謎の壁からの脱出』",
       "type": null,
       "start_type": "一斉スタート",
       "max_team_size": 4,
-      "is_anytime": false
+      "is_anytime": false,
+      "duration_min": 90,
+      "price_text": "（前売）6,300円〜"
     },
     "https://realdgame.jp/shop/nagoya/events/chinbotsusen/": {
       "title": "リアル脱出ゲーム『ある沈没船からの脱出』",
       "type": null,
       "start_type": "随時スタート",
       "max_team_size": 2,
-      "is_anytime": true
+      "is_anytime": true,
+      "duration_min": 20,
+      "price_text": "（前売）2,400円〜"
     },
     "https://realdgame.jp/shop/nagoya/events/krklgc/": {
       "title": "『コロコロジック』",
       "type": null,
       "start_type": "一斉スタート",
       "max_team_size": 3,
-      "is_anytime": false
+      "is_anytime": false,
+      "duration_min": 20,
+      "price_text": "（前売）一人あたり900円～"
     },
     "https://realdgame.jp/shop/nagoya/events/genba_sousa/": {
       "title": "現場捜査ゲーム『演じすぎた男』",
       "type": null,
       "start_type": "随時スタート",
       "max_team_size": 3,
-      "is_anytime": true
+      "is_anytime": true,
+      "duration_min": 70,
+      "price_text": "（前売）4,000円〜"
     },
     "https://realdgame.jp/mystery_tower/": {
       "title": "TOWER GAME Series『MYSTERY TOWER ミステリータワーからの脱出』",
       "type": null,
       "start_type": "随時スタート",
       "max_team_size": 3,
-      "is_anytime": true
+      "is_anytime": true,
+      "duration_min": 20,
+      "price_text": "（前売）4,500円〜"
     },
     "https://realdgame.jp/s/beat_tower/": {
       "title": "TOWER GAME Series『BEAT TOWER ビートタワーからの脱出』",
       "type": null,
       "start_type": "随時スタート",
       "max_team_size": 3,
-      "is_anytime": true
+      "is_anytime": true,
+      "duration_min": 20,
+      "price_text": "（前売）4,500円〜"
     },
     "https://realdgame.jp/s/spymmb/": {
       "title": "MYSTERY MAIL BOX『スパイミッションからの脱出-パンドラの箱と裏切りの銃弾-』",
       "type": null,
       "start_type": "随時スタート",
       "max_team_size": null,
-      "is_anytime": true
+      "is_anytime": true,
+      "duration_min": 90,
+      "price_text": "（前売）1,800円～"
     },
     "https://realdgame.jp/shop/nagoya/events/osu_nazo/": {
       "title": "ナゾトキ街歩きゲーム『なごや大須謎解き食べ歩き〜でらうまい謎はいかが？〜』",
       "type": null,
       "start_type": "随時スタート",
       "max_team_size": null,
-      "is_anytime": true
+      "is_anytime": true,
+      "duration_min": 120,
+      "price_text": "2,100円"
     },
     "https://realdgame.jp/shop/nagoya/events/snoopy1/": {
       "title": "SCRAP×SNOOPY 謎解きPROJECT『スヌーピーと謎解きサーカス団』",
       "type": null,
       "start_type": "随時スタート",
       "max_team_size": null,
-      "is_anytime": true
+      "is_anytime": true,
+      "duration_min": 60,
+      "price_text": "（前売）2,200円〜"
     },
     "https://realdgame.jp/shop/nagoya/events/snoopy2/": {
       "title": "SCRAP×SNOOPY 謎解きPROJECT『スヌーピーと秘密のレシピ』",
       "type": null,
       "start_type": "随時スタート",
       "max_team_size": null,
-      "is_anytime": true
+      "is_anytime": true,
+      "duration_min": 60,
+      "price_text": "（前売）2,200円〜"
     },
     "https://realdgame.jp/shop/nagoya/events/snoopy3/": {
       "title": "SCRAP×SNOOPY 謎解きPROJECT『スヌーピーと不思議な絵』",
       "type": null,
       "start_type": "随時スタート",
       "max_team_size": null,
-      "is_anytime": true
+      "is_anytime": true,
+      "duration_min": 60,
+      "price_text": "（前売）2,200円〜"
     },
     "https://realdgame.jp/s/tensura/": {
       "title": "リアル脱出ゲーム×転生したらスライムだった件『謀略のテンペストサーカスからの脱出』",
       "type": null,
       "start_type": "随時スタート",
       "max_team_size": null,
-      "is_anytime": true
+      "is_anytime": true,
+      "duration_min": 150,
+      "price_text": "（前売）2,500円〜"
     },
     "https://realdgame.jp/shop/nagoya/events/layton_mmb/": {
       "title": "MYSTERY MAIL BOX×レイトン ミステリー探偵社『カトリーエイルと死者からの手紙』",
       "type": null,
       "start_type": "随時スタート",
       "max_team_size": null,
-      "is_anytime": true
+      "is_anytime": true,
+      "duration_min": 60,
+      "price_text": "（前売）2,000円〜"
     },
     "https://realdgame.jp/shop/nagoya/events/nazocon/": {
       "title": "MYSTERY MAIL BOX 『ナゾコンからの挑戦状』",
       "type": null,
       "start_type": "随時スタート",
       "max_team_size": null,
-      "is_anytime": true
+      "is_anytime": true,
+      "duration_min": 30,
+      "price_text": "（前売）1,400円〜"
     },
     "https://realdgame.jp/shop/nagoya/events/mysteryman/": {
       "title": "Mystery Mail Box『Mystery Manからの招待状』",
       "type": null,
       "start_type": "随時スタート",
       "max_team_size": null,
-      "is_anytime": true
+      "is_anytime": true,
+      "duration_min": 30,
+      "price_text": "（前売）1,400円〜"
     }
   },
   "meta_by_title": {
@@ -365,238 +459,306 @@
       "type": "ホール型",
       "start_type": "随時スタート",
       "max_team_size": 4,
-      "is_anytime": true
+      "is_anytime": true,
+      "duration_min": 110,
+      "price_text": "（前売）4,000円～"
     },
     "名古屋店ふゆまつり2026": {
       "title": "名古屋店ふゆまつり2026",
       "type": null,
       "start_type": "随時スタート",
       "max_team_size": 4,
-      "is_anytime": true
+      "is_anytime": true,
+      "duration_min": 110,
+      "price_text": "（前売）4,800円〜"
     },
     "リアル脱出ゲーム「マッド博士の異常な遺言状」（リバイバル）": {
       "title": "リアル脱出ゲーム『マッド博士の異常な遺言状』（リバイバル）",
       "type": "ホール型",
       "start_type": "一斉スタート",
       "max_team_size": 6,
-      "is_anytime": false
+      "is_anytime": false,
+      "duration_min": 100,
+      "price_text": "（前売）3,500円～"
     },
     "TOKIQILLIMITEDNAGOYA": {
       "title": "TOKIQIL LIMITED NAGOYA",
       "type": null,
       "start_type": "一斉スタート",
       "max_team_size": 1,
-      "is_anytime": false
+      "is_anytime": false,
+      "duration_min": 60,
+      "price_text": "一律：2,000円"
     },
     "リアル脱出ゲーム「パズルルームからの脱出2」（リバイバル）": {
       "title": "リアル脱出ゲーム『パズルルームからの脱出2』（リバイバル）",
       "type": "ルーム型",
       "start_type": "一斉スタート",
       "max_team_size": 10,
-      "is_anytime": false
+      "is_anytime": false,
+      "duration_min": 100,
+      "price_text": "（前売）3,600円～"
     },
     "Fate/GrandOrder×リアル脱出ゲーム「謎特異点FINAL無間冤罪地獄からの脱出」": {
       "title": "Fate/Grand Order×リアル脱出ゲーム 『謎特異点 FINAL 無間冤罪地獄からの脱出』",
       "type": "ホール型",
       "start_type": "一斉スタート",
       "max_team_size": 6,
-      "is_anytime": false
+      "is_anytime": false,
+      "duration_min": 120,
+      "price_text": "（前売）4,500円〜"
     },
     "リアル脱出ゲーム×「逃げ上手の若君」「鬼々迫る戦場からの脱出」": {
       "title": "リアル脱出ゲーム×『逃げ上手の若君』『鬼々迫る戦場からの脱出』",
       "type": "ホール型",
       "start_type": "一斉スタート",
       "max_team_size": 4,
-      "is_anytime": false
+      "is_anytime": false,
+      "duration_min": 120,
+      "price_text": "（前売）3,800円〜"
     },
     "リアル脱出ゲーム「真夜中の宇宙博物館からの脱出」": {
       "title": "リアル脱出ゲーム『真夜中の宇宙博物館からの脱出』",
       "type": "ホール型",
       "start_type": "一斉スタート",
       "max_team_size": 4,
-      "is_anytime": false
+      "is_anytime": false,
+      "duration_min": 110,
+      "price_text": "（前売）3,900円〜"
     },
     "リアル脱出ゲーム×葬送のフリーレン「魔族潜む村からの脱出」": {
       "title": "リアル脱出ゲーム×葬送のフリーレン『魔族潜む村からの脱出』",
       "type": "ホール型",
       "start_type": "一斉スタート",
       "max_team_size": 4,
-      "is_anytime": false
+      "is_anytime": false,
+      "duration_min": 120,
+      "price_text": "（前売）3,700円〜"
     },
     "リアル脱出ゲーム×名探偵コナン「疾風の追走からの脱出」": {
       "title": "リアル脱出ゲーム×名探偵コナン『疾風の追走からの脱出』",
       "type": "ホール型",
       "start_type": "一斉スタート",
       "max_team_size": 6,
-      "is_anytime": false
+      "is_anytime": false,
+      "duration_min": 120,
+      "price_text": "（前売）3,700円〜"
     },
     "リアル脱出ゲーム×名探偵コナンFILE.4「黒き暗殺者からの脱出」（リバイバル）": {
       "title": "リアル脱出ゲーム×名探偵コナン FILE.4『黒き暗殺者からの脱出』（リバイバル）",
       "type": "ホール型",
       "start_type": "一斉スタート",
       "max_team_size": 6,
-      "is_anytime": false
+      "is_anytime": false,
+      "duration_min": 120,
+      "price_text": "（前売）3,500円〜"
     },
     "リアル脱出ゲーム「ある実験室からの脱出」（リバイバル）": {
       "title": "リアル脱出ゲーム『ある実験室からの脱出』（リバイバル）",
       "type": "ホール型",
       "start_type": "一斉スタート",
       "max_team_size": 4,
-      "is_anytime": false
+      "is_anytime": false,
+      "duration_min": 35,
+      "price_text": "（前売）2,400円～"
     },
     "リアル脱出ゲーム「からくりの罠潜む忍者屋敷からの脱出」": {
       "title": "リアル脱出ゲーム『からくりの罠潜む忍者屋敷からの脱出』",
       "type": "ルーム型",
       "start_type": "一斉スタート",
       "max_team_size": 8,
-      "is_anytime": false
+      "is_anytime": false,
+      "duration_min": 80,
+      "price_text": "（前売）4,200円〜"
     },
     "リアル脱出ゲーム「ナゾだらけの部屋からの脱出」（リバイバル）": {
       "title": "リアル脱出ゲーム『ナゾだらけの部屋からの脱出』（リバイバル）",
       "type": null,
       "start_type": "随時スタート",
       "max_team_size": 4,
-      "is_anytime": true
+      "is_anytime": true,
+      "duration_min": 70,
+      "price_text": "（前売）一人あたり2,500円〜"
     },
     "リアル脱出ゲーム「パズルルームからの脱出」（リバイバル）": {
       "title": "リアル脱出ゲーム『パズルルームからの脱出』（リバイバル）",
       "type": "ルーム型",
       "start_type": "一斉スタート",
       "max_team_size": 10,
-      "is_anytime": false
+      "is_anytime": false,
+      "duration_min": 100,
+      "price_text": "（前売）3,500円〜"
     },
     "リアル脱出ゲーム「アイテムだらけの部屋からの脱出」": {
       "title": "リアル脱出ゲーム『アイテムだらけの部屋からの脱出』",
       "type": "ルーム型",
       "start_type": "一斉スタート",
       "max_team_size": 8,
-      "is_anytime": false
+      "is_anytime": false,
+      "duration_min": 80,
+      "price_text": "（前売）3,800円〜"
     },
     "リアル脱出ゲーム「マグノリア銀行からの脱出」（リバイバル）": {
       "title": "リアル脱出ゲーム『マグノリア銀行からの脱出』（リバイバル）",
       "type": "ルーム型",
       "start_type": "一斉スタート",
       "max_team_size": 6,
-      "is_anytime": false
+      "is_anytime": false,
+      "duration_min": 100,
+      "price_text": "（前売）3,600円～"
     },
     "リアル脱出ゲーム「謎の部屋からの脱出」（リバイバル）": {
       "title": "リアル脱出ゲーム『謎の部屋からの脱出』（リバイバル）",
       "type": "ルーム型",
       "start_type": "一斉スタート",
       "max_team_size": 10,
-      "is_anytime": false
+      "is_anytime": false,
+      "duration_min": 100,
+      "price_text": "（前売）3,900円〜"
     },
     "リアル脱出ゲーム「EscapefromTheREDROOM」": {
       "title": "リアル脱出ゲーム『Escape from The RED ROOM』",
       "type": "ルーム型",
       "start_type": "一斉スタート",
       "max_team_size": 6,
-      "is_anytime": false
+      "is_anytime": false,
+      "duration_min": 45,
+      "price_text": "（前売）3,000円〜"
     },
     "リアル脱出ゲーム「謎の壁からの脱出」": {
       "title": "リアル脱出ゲーム『謎の壁からの脱出』",
       "type": null,
       "start_type": "一斉スタート",
       "max_team_size": 4,
-      "is_anytime": false
+      "is_anytime": false,
+      "duration_min": 90,
+      "price_text": "（前売）6,300円〜"
     },
     "リアル脱出ゲーム「ある沈没船からの脱出」": {
       "title": "リアル脱出ゲーム『ある沈没船からの脱出』",
       "type": null,
       "start_type": "随時スタート",
       "max_team_size": 2,
-      "is_anytime": true
+      "is_anytime": true,
+      "duration_min": 20,
+      "price_text": "（前売）2,400円〜"
     },
     "「コロコロジック」": {
       "title": "『コロコロジック』",
       "type": null,
       "start_type": "一斉スタート",
       "max_team_size": 3,
-      "is_anytime": false
+      "is_anytime": false,
+      "duration_min": 20,
+      "price_text": "（前売）一人あたり900円～"
     },
     "現場捜査ゲーム「演じすぎた男」": {
       "title": "現場捜査ゲーム『演じすぎた男』",
       "type": null,
       "start_type": "随時スタート",
       "max_team_size": 3,
-      "is_anytime": true
+      "is_anytime": true,
+      "duration_min": 70,
+      "price_text": "（前売）4,000円〜"
     },
     "TOWERGAMESeries「MYSTERYTOWERミステリータワーからの脱出」": {
       "title": "TOWER GAME Series『MYSTERY TOWER ミステリータワーからの脱出』",
       "type": null,
       "start_type": "随時スタート",
       "max_team_size": 3,
-      "is_anytime": true
+      "is_anytime": true,
+      "duration_min": 20,
+      "price_text": "（前売）4,500円〜"
     },
     "TOWERGAMESeries「BEATTOWERビートタワーからの脱出」": {
       "title": "TOWER GAME Series『BEAT TOWER ビートタワーからの脱出』",
       "type": null,
       "start_type": "随時スタート",
       "max_team_size": 3,
-      "is_anytime": true
+      "is_anytime": true,
+      "duration_min": 20,
+      "price_text": "（前売）4,500円〜"
     },
     "MYSTERYMAILBOX「スパイミッションからの脱出-パンドラの箱と裏切りの銃弾-」": {
       "title": "MYSTERY MAIL BOX『スパイミッションからの脱出-パンドラの箱と裏切りの銃弾-』",
       "type": null,
       "start_type": "随時スタート",
       "max_team_size": null,
-      "is_anytime": true
+      "is_anytime": true,
+      "duration_min": 90,
+      "price_text": "（前売）1,800円～"
     },
     "ナゾトキ街歩きゲーム「なごや大須謎解き食べ歩き〜でらうまい謎はいかが？〜」": {
       "title": "ナゾトキ街歩きゲーム『なごや大須謎解き食べ歩き〜でらうまい謎はいかが？〜』",
       "type": null,
       "start_type": "随時スタート",
       "max_team_size": null,
-      "is_anytime": true
+      "is_anytime": true,
+      "duration_min": 120,
+      "price_text": "2,100円"
     },
     "SCRAP×SNOOPY謎解きPROJECT「スヌーピーと謎解きサーカス団」": {
       "title": "SCRAP×SNOOPY 謎解きPROJECT『スヌーピーと謎解きサーカス団』",
       "type": null,
       "start_type": "随時スタート",
       "max_team_size": null,
-      "is_anytime": true
+      "is_anytime": true,
+      "duration_min": 60,
+      "price_text": "（前売）2,200円〜"
     },
     "SCRAP×SNOOPY謎解きPROJECT「スヌーピーと秘密のレシピ」": {
       "title": "SCRAP×SNOOPY 謎解きPROJECT『スヌーピーと秘密のレシピ』",
       "type": null,
       "start_type": "随時スタート",
       "max_team_size": null,
-      "is_anytime": true
+      "is_anytime": true,
+      "duration_min": 60,
+      "price_text": "（前売）2,200円〜"
     },
     "SCRAP×SNOOPY謎解きPROJECT「スヌーピーと不思議な絵」": {
       "title": "SCRAP×SNOOPY 謎解きPROJECT『スヌーピーと不思議な絵』",
       "type": null,
       "start_type": "随時スタート",
       "max_team_size": null,
-      "is_anytime": true
+      "is_anytime": true,
+      "duration_min": 60,
+      "price_text": "（前売）2,200円〜"
     },
     "リアル脱出ゲーム×転生したらスライムだった件「謀略のテンペストサーカスからの脱出」": {
       "title": "リアル脱出ゲーム×転生したらスライムだった件『謀略のテンペストサーカスからの脱出』",
       "type": null,
       "start_type": "随時スタート",
       "max_team_size": null,
-      "is_anytime": true
+      "is_anytime": true,
+      "duration_min": 150,
+      "price_text": "（前売）2,500円〜"
     },
     "MYSTERYMAILBOX×レイトンミステリー探偵社「カトリーエイルと死者からの手紙」": {
       "title": "MYSTERY MAIL BOX×レイトン ミステリー探偵社『カトリーエイルと死者からの手紙』",
       "type": null,
       "start_type": "随時スタート",
       "max_team_size": null,
-      "is_anytime": true
+      "is_anytime": true,
+      "duration_min": 60,
+      "price_text": "（前売）2,000円〜"
     },
     "MYSTERYMAILBOX「ナゾコンからの挑戦状」": {
       "title": "MYSTERY MAIL BOX 『ナゾコンからの挑戦状』",
       "type": null,
       "start_type": "随時スタート",
       "max_team_size": null,
-      "is_anytime": true
+      "is_anytime": true,
+      "duration_min": 30,
+      "price_text": "（前売）1,400円〜"
     },
     "MysteryMailBox「MysteryManからの招待状」": {
       "title": "Mystery Mail Box『Mystery Manからの招待状』",
       "type": null,
       "start_type": "随時スタート",
       "max_team_size": null,
-      "is_anytime": true
+      "is_anytime": true,
+      "duration_min": 30,
+      "price_text": "（前売）1,400円〜"
     }
   }
 }

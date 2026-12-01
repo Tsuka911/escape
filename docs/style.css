@@ -641,3 +641,131 @@ html, body {
 @keyframes spin { to { transform: rotate(360deg); } }
 
 .foot-note { font-size: 0.74rem; color: var(--text-faint); font-weight: 600; margin-top: 0.6rem; }
+
+/* ============================================================
+   LINE共有（share.js）
+   ============================================================ */
+
+/* カード内の小さな共有アイコンボタン */
+.share-icon {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  padding: 0.48rem 0;
+  border-radius: 9px;
+  border: 1px solid var(--border-soft);
+  background: var(--chip);
+  color: var(--text-sub);
+  cursor: pointer;
+}
+.share-icon:hover { border-color: var(--accent); color: var(--accent); background: #fff; }
+.slot-card .card-links { margin-top: auto; }
+
+/* 検索結果の先頭に出す「まとめて送る」ボタン */
+.share-bar { margin: 0.2rem 0 0.9rem; }
+.share-bar svg { margin-right: 0.1rem; }
+
+/* 共有シート本体 */
+.share-modal { max-height: 88vh; }
+.share-body {
+  overflow-y: auto;
+  padding: 0.9rem 1rem 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+/* シート内の要素が縦につぶれないようにする（.share-body が縦並びのflexのため） */
+.share-body > * { flex-shrink: 0; }
+.share-tabs { width: 100%; }
+.share-tabs button { flex: 1; }
+
+.share-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  padding: 0.8rem;
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  background: #FAFCFF;
+}
+/* [hidden] より .share-fields の display:flex が強いので、明示的に消す */
+.share-fields[hidden] { display: none; }
+.share-field { display: flex; flex-direction: column; gap: 0.3rem; min-width: 0; }
+.share-field > span {
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--text-sub);
+}
+.share-field input,
+.share-field select {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid var(--border-soft);
+  border-radius: 9px;
+  background: #fff;
+  color: var(--text);
+  font-family: var(--app-font);
+  font-size: 0.95rem;
+  font-weight: 700;
+  padding: 0.5rem 0.6rem;
+}
+.share-field input:focus,
+.share-field select:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
+.share-row { display: flex; gap: 0.6rem; }
+.share-row .share-field { flex: 1; }
+
+/* 公式の目安料金（タップで金額欄に入る） */
+.share-hint {
+  text-align: left;
+  border: none;
+  background: none;
+  padding: 0;
+  font-family: var(--app-font);
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--accent);
+  cursor: pointer;
+}
+
+/* 送信前に編集できるテキスト */
+.share-text {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid var(--border-soft);
+  border-radius: 11px;
+  background: #fff;
+  color: var(--text);
+  font-family: var(--app-font);
+  font-size: 0.88rem;
+  font-weight: 500;
+  line-height: 1.6;
+  padding: 0.7rem 0.8rem;
+  min-height: 190px;
+  resize: vertical;
+}
+.share-text:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
+
+.share-actions { display: flex; flex-direction: column; gap: 0.5rem; }
+.share-actions-sub { display: flex; gap: 0.5rem; }
+.share-actions-sub .btn { flex: 1; }
+
+/* コピー完了などの短い通知 */
+.share-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 2rem;
+  transform: translate(-50%, 1rem);
+  z-index: 80;
+  padding: 0.6rem 1.1rem;
+  border-radius: 999px;
+  background: rgba(26, 34, 48, 0.92);
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 700;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .18s ease, transform .18s ease;
+}
+.share-toast.on { opacity: 1; transform: translate(-50%, 0); }

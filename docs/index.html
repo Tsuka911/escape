@@ -113,6 +113,8 @@
   <!-- ピッカー等のモーダル差し込み先 -->
   <div id="modalRoot"></div>
 
+  <!-- share.js は app.js より先に読む（app.js が共有ボタンの関数を使うため） -->
+  <script src="share.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
