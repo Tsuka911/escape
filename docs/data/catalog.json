@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T00:27:07+09:00",
+  "updated_at": "2026-12-08T16:25:44+09:00",
   "events": [
     {
       "event_name": "『コロコロジック』",
@@ -226,24 +226,6 @@
       "is_anytime": false,
       "duration_min": 120,
       "price_text": "（前売）3,700円〜"
-    },
-    "https://realdgame.jp/s/conan2026/": {
-      "title": "リアル脱出ゲーム×名探偵コナン『疾風の追走からの脱出』",
-      "type": "ホール型",
-      "start_type": "一斉スタート",
-      "max_team_size": 6,
-      "is_anytime": false,
-      "duration_min": 120,
-      "price_text": "（前売）3,700円〜"
-    },
-    "https://realdgame.jp/shop/nagoya/events/asasin26/": {
-      "title": "リアル脱出ゲーム×名探偵コナン FILE.4『黒き暗殺者からの脱出』（リバイバル）",
-      "type": "ホール型",
-      "start_type": "一斉スタート",
-      "max_team_size": 6,
-      "is_anytime": false,
-      "duration_min": 120,
-      "price_text": "（前売）3,500円〜"
     },
     "https://realdgame.jp/shop/nagoya/events/jikken26/": {
       "title": "リアル脱出ゲーム『ある実験室からの脱出』（リバイバル）",
@@ -534,24 +516,6 @@
       "is_anytime": false,
       "duration_min": 120,
       "price_text": "（前売）3,700円〜"
-    },
-    "リアル脱出ゲーム×名探偵コナン「疾風の追走からの脱出」": {
-      "title": "リアル脱出ゲーム×名探偵コナン『疾風の追走からの脱出』",
-      "type": "ホール型",
-      "start_type": "一斉スタート",
-      "max_team_size": 6,
-      "is_anytime": false,
-      "duration_min": 120,
-      "price_text": "（前売）3,700円〜"
-    },
-    "リアル脱出ゲーム×名探偵コナンFILE.4「黒き暗殺者からの脱出」（リバイバル）": {
-      "title": "リアル脱出ゲーム×名探偵コナン FILE.4『黒き暗殺者からの脱出』（リバイバル）",
-      "type": "ホール型",
-      "start_type": "一斉スタート",
-      "max_team_size": 6,
-      "is_anytime": false,
-      "duration_min": 120,
-      "price_text": "（前売）3,500円〜"
     },
     "リアル脱出ゲーム「ある実験室からの脱出」（リバイバル）": {
       "title": "リアル脱出ゲーム『ある実験室からの脱出』（リバイバル）",
