@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T16:25:44+09:00",
+  "updated_at": "2026-12-16T00:55:57+09:00",
   "events": [
     {
       "event_name": "『コロコロジック』",
@@ -155,12 +155,30 @@
       "duration_min": 110,
       "price_text": "（前売）4,000円～"
     },
+    "https://realdgame.jp/s/fgo2026": {
+      "title": "Fate/Grand Order×リアル脱出ゲーム 『謎特異点 FINAL 無間冤罪地獄からの脱出』",
+      "type": "ホール型",
+      "start_type": "一斉スタート",
+      "max_team_size": 6,
+      "is_anytime": false,
+      "duration_min": 120,
+      "price_text": "（前売）4,500円〜"
+    },
+    "https://realdgame.jp/s/space-museum/": {
+      "title": "リアル脱出ゲーム『真夜中の宇宙博物館からの脱出』",
+      "type": "ホール型",
+      "start_type": "一斉スタート",
+      "max_team_size": 4,
+      "is_anytime": false,
+      "duration_min": 110,
+      "price_text": "（前売）3,900円〜"
+    },
     "https://realdgame.jp/shop/nagoya/events/winterfes2026/": {
       "title": "名古屋店ふゆまつり2026",
       "type": null,
-      "start_type": "随時スタート",
+      "start_type": "一斉スタート",
       "max_team_size": 4,
-      "is_anytime": true,
+      "is_anytime": false,
       "duration_min": 110,
       "price_text": "（前売）4,800円〜"
     },
@@ -173,33 +191,6 @@
       "duration_min": 100,
       "price_text": "（前売）3,500円～"
     },
-    "https://realdgame.jp/shop/nagoya/events/tokiqil-limited-nagoya/": {
-      "title": "TOKIQIL LIMITED NAGOYA",
-      "type": null,
-      "start_type": "一斉スタート",
-      "max_team_size": 1,
-      "is_anytime": false,
-      "duration_min": 60,
-      "price_text": "一律：2,000円"
-    },
-    "https://realdgame.jp/shop/nagoya/events/puzzle22025/": {
-      "title": "リアル脱出ゲーム『パズルルームからの脱出2』（リバイバル）",
-      "type": "ルーム型",
-      "start_type": "一斉スタート",
-      "max_team_size": 10,
-      "is_anytime": false,
-      "duration_min": 100,
-      "price_text": "（前売）3,600円～"
-    },
-    "https://realdgame.jp/s/fgo2026": {
-      "title": "Fate/Grand Order×リアル脱出ゲーム 『謎特異点 FINAL 無間冤罪地獄からの脱出』",
-      "type": "ホール型",
-      "start_type": "一斉スタート",
-      "max_team_size": 6,
-      "is_anytime": false,
-      "duration_min": 120,
-      "price_text": "（前売）4,500円〜"
-    },
     "https://realdgame.jp/s/nigewaka/": {
       "title": "リアル脱出ゲーム×『逃げ上手の若君』『鬼々迫る戦場からの脱出』",
       "type": "ホール型",
@@ -208,15 +199,6 @@
       "is_anytime": false,
       "duration_min": 120,
       "price_text": "（前売）3,800円〜"
-    },
-    "https://realdgame.jp/s/space-museum/": {
-      "title": "リアル脱出ゲーム『真夜中の宇宙博物館からの脱出』",
-      "type": "ホール型",
-      "start_type": "一斉スタート",
-      "max_team_size": 4,
-      "is_anytime": false,
-      "duration_min": 110,
-      "price_text": "（前売）3,900円〜"
     },
     "https://realdgame.jp/s/frieren2/": {
       "title": "リアル脱出ゲーム×葬送のフリーレン『魔族潜む村からの脱出』",
@@ -254,14 +236,14 @@
       "duration_min": 70,
       "price_text": "（前売）一人あたり2,500円〜"
     },
-    "https://realdgame.jp/shop/nagoya/events/puzzle12025/": {
-      "title": "リアル脱出ゲーム『パズルルームからの脱出』（リバイバル）",
+    "https://realdgame.jp/shop/nagoya/events/puzzle22025/": {
+      "title": "リアル脱出ゲーム『パズルルームからの脱出2』（リバイバル）",
       "type": "ルーム型",
       "start_type": "一斉スタート",
       "max_team_size": 10,
       "is_anytime": false,
       "duration_min": 100,
-      "price_text": "（前売）3,500円〜"
+      "price_text": "（前売）3,600円～"
     },
     "https://realdgame.jp/s/item/": {
       "title": "リアル脱出ゲーム『アイテムだらけの部屋からの脱出』",
@@ -445,12 +427,30 @@
       "duration_min": 110,
       "price_text": "（前売）4,000円～"
     },
+    "Fate/GrandOrder×リアル脱出ゲーム「謎特異点FINAL無間冤罪地獄からの脱出」": {
+      "title": "Fate/Grand Order×リアル脱出ゲーム 『謎特異点 FINAL 無間冤罪地獄からの脱出』",
+      "type": "ホール型",
+      "start_type": "一斉スタート",
+      "max_team_size": 6,
+      "is_anytime": false,
+      "duration_min": 120,
+      "price_text": "（前売）4,500円〜"
+    },
+    "リアル脱出ゲーム「真夜中の宇宙博物館からの脱出」": {
+      "title": "リアル脱出ゲーム『真夜中の宇宙博物館からの脱出』",
+      "type": "ホール型",
+      "start_type": "一斉スタート",
+      "max_team_size": 4,
+      "is_anytime": false,
+      "duration_min": 110,
+      "price_text": "（前売）3,900円〜"
+    },
     "名古屋店ふゆまつり2026": {
       "title": "名古屋店ふゆまつり2026",
       "type": null,
-      "start_type": "随時スタート",
+      "start_type": "一斉スタート",
       "max_team_size": 4,
-      "is_anytime": true,
+      "is_anytime": false,
       "duration_min": 110,
       "price_text": "（前売）4,800円〜"
     },
@@ -463,33 +463,6 @@
       "duration_min": 100,
       "price_text": "（前売）3,500円～"
     },
-    "TOKIQILLIMITEDNAGOYA": {
-      "title": "TOKIQIL LIMITED NAGOYA",
-      "type": null,
-      "start_type": "一斉スタート",
-      "max_team_size": 1,
-      "is_anytime": false,
-      "duration_min": 60,
-      "price_text": "一律：2,000円"
-    },
-    "リアル脱出ゲーム「パズルルームからの脱出2」（リバイバル）": {
-      "title": "リアル脱出ゲーム『パズルルームからの脱出2』（リバイバル）",
-      "type": "ルーム型",
-      "start_type": "一斉スタート",
-      "max_team_size": 10,
-      "is_anytime": false,
-      "duration_min": 100,
-      "price_text": "（前売）3,600円～"
-    },
-    "Fate/GrandOrder×リアル脱出ゲーム「謎特異点FINAL無間冤罪地獄からの脱出」": {
-      "title": "Fate/Grand Order×リアル脱出ゲーム 『謎特異点 FINAL 無間冤罪地獄からの脱出』",
-      "type": "ホール型",
-      "start_type": "一斉スタート",
-      "max_team_size": 6,
-      "is_anytime": false,
-      "duration_min": 120,
-      "price_text": "（前売）4,500円〜"
-    },
     "リアル脱出ゲーム×「逃げ上手の若君」「鬼々迫る戦場からの脱出」": {
       "title": "リアル脱出ゲーム×『逃げ上手の若君』『鬼々迫る戦場からの脱出』",
       "type": "ホール型",
@@ -498,15 +471,6 @@
       "is_anytime": false,
       "duration_min": 120,
       "price_text": "（前売）3,800円〜"
-    },
-    "リアル脱出ゲーム「真夜中の宇宙博物館からの脱出」": {
-      "title": "リアル脱出ゲーム『真夜中の宇宙博物館からの脱出』",
-      "type": "ホール型",
-      "start_type": "一斉スタート",
-      "max_team_size": 4,
-      "is_anytime": false,
-      "duration_min": 110,
-      "price_text": "（前売）3,900円〜"
     },
     "リアル脱出ゲーム×葬送のフリーレン「魔族潜む村からの脱出」": {
       "title": "リアル脱出ゲーム×葬送のフリーレン『魔族潜む村からの脱出』",
@@ -544,14 +508,14 @@
       "duration_min": 70,
       "price_text": "（前売）一人あたり2,500円〜"
     },
-    "リアル脱出ゲーム「パズルルームからの脱出」（リバイバル）": {
-      "title": "リアル脱出ゲーム『パズルルームからの脱出』（リバイバル）",
+    "リアル脱出ゲーム「パズルルームからの脱出2」（リバイバル）": {
+      "title": "リアル脱出ゲーム『パズルルームからの脱出2』（リバイバル）",
       "type": "ルーム型",
       "start_type": "一斉スタート",
       "max_team_size": 10,
       "is_anytime": false,
       "duration_min": 100,
-      "price_text": "（前売）3,500円〜"
+      "price_text": "（前売）3,600円～"
     },
     "リアル脱出ゲーム「アイテムだらけの部屋からの脱出」": {
       "title": "リアル脱出ゲーム『アイテムだらけの部屋からの脱出』",
