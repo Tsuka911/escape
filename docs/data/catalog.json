@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-16T00:55:57+09:00",
+  "updated_at": "2026-12-22T12:02:46+09:00",
   "events": [
+    {
+      "event_name": "Fate/Grand Order×リアル脱出ゲーム 『謎特異点 FINAL 無間冤罪地獄からの脱出』",
+      "raw_name": "【名古屋店】Fate/Grand Order×リアル脱出ゲーム 『謎特異点 FINAL 無間冤罪地獄からの脱出』",
+      "event_url": "https://realdgame.jp/s/fgo2026",
+      "tickets_url": "https://scrapticket.jp/events/?shop_id=93&content_code=01fgofin",
+      "type": "ホール型",
+      "max_team_size": 6,
+      "duration_min": 120,
+      "price_text": "（前売）4,500円〜",
+      "order_unit": "人"
+    },
     {
       "event_name": "『コロコロジック』",
       "raw_name": "【名古屋店】『コロコロジック』",
@@ -42,7 +53,7 @@
       "type": "ルーム型",
       "max_team_size": 6,
       "duration_min": 45,
-      "price_text": "（前売）3,000円〜",
+      "price_text": "（前売）3,600円〜",
       "order_unit": "人"
     },
     {
@@ -75,7 +86,7 @@
       "type": "ルーム型",
       "max_team_size": 8,
       "duration_min": 80,
-      "price_text": "（前売）3,800円〜",
+      "price_text": "（前売）4,000円〜",
       "order_unit": "人"
     },
     {
@@ -252,7 +263,7 @@
       "max_team_size": 8,
       "is_anytime": false,
       "duration_min": 80,
-      "price_text": "（前売）3,800円〜"
+      "price_text": "（前売）4,000円〜"
     },
     "https://realdgame.jp/shop/nagoya/events/magnolia2025/": {
       "title": "リアル脱出ゲーム『マグノリア銀行からの脱出』（リバイバル）",
@@ -279,7 +290,7 @@
       "max_team_size": 6,
       "is_anytime": false,
       "duration_min": 45,
-      "price_text": "（前売）3,000円〜"
+      "price_text": "（前売）3,600円〜"
     },
     "https://realdgame.jp/shop/nagoya/events/nazokabe/": {
       "title": "リアル脱出ゲーム『謎の壁からの脱出』",
@@ -524,7 +535,7 @@
       "max_team_size": 8,
       "is_anytime": false,
       "duration_min": 80,
-      "price_text": "（前売）3,800円〜"
+      "price_text": "（前売）4,000円〜"
     },
     "リアル脱出ゲーム「マグノリア銀行からの脱出」（リバイバル）": {
       "title": "リアル脱出ゲーム『マグノリア銀行からの脱出』（リバイバル）",
@@ -551,7 +562,7 @@
       "max_team_size": 6,
       "is_anytime": false,
       "duration_min": 45,
-      "price_text": "（前売）3,000円〜"
+      "price_text": "（前売）3,600円〜"
     },
     "リアル脱出ゲーム「謎の壁からの脱出」": {
       "title": "リアル脱出ゲーム『謎の壁からの脱出』",
